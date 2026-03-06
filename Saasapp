@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Saasapp</title>
+</head>
+
+<body>
+
+<h1>Saasapp</h1>
+<p>Your free app is working.</p>
+
+<button onclick="sayHello()">Click Me</button>
+
+<script>
+function sayHello(){
+alert("Your SaaS app is alive!");
+}
+</script>
+
+</body>
+</html>
